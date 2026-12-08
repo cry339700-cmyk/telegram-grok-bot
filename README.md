@@ -1,3 +1,30 @@
+# Telegram Grok Bot
+
+A Grok-powered chatbot for Telegram — under 100 lines of Python, with Chinese comments. Chat with Grok inside Telegram, with conversation context.
+
+## What it does
+
+- Chat with Grok (default `grok-4.3`, switchable to `grok-4.7` via env)
+- Remembers the last 10 turns of conversation
+- `/start` to say hello, `/new` to clear history
+- Friendly message when an API key is missing, instead of a raw error
+
+## Quick start
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env   # fill in TELEGRAM_BOT_TOKEN and GROK_API_KEY
+python bot.py
+```
+
+Get the token from [@BotFather](https://t.me/BotFather) (`/newbot`), and the key from [console.x.ai](https://console.x.ai) → Settings → API Keys.
+
+## Stack
+
+Python · python-telegram-bot · xAI Grok API (OpenAI-compatible)
+
+---
+
 # Telegram + Grok 机器人（新手入门版）
 
 一个能放在 Telegram 里用的 Grok 聊天机器人，代码不到 100 行，带中文注释。
